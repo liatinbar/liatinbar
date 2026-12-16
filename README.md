@@ -1,16 +1,31 @@
-## Hi there 👋
+### Hi, I'm Liat 👋
 
-<!--
-**liatinbar/liatinbar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Product designer who builds.** I take products from UX research and strategy through UI design to working, AI-built front ends, so that developers get a real product, ready for full integration, instead of a static prototype.
 
-Here are some ideas to get you started:
+🌐 **Portfolio:** [liatinbar.github.io/portfolio](https://liatinbar.github.io/portfolio/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+#### Selected work
+
+| Project | What it is | |
+|---|---|---|
+| **[wecom online](https://github.com/liatinbar/wecom-demo)** | A mobile operator's customer journey, redesigned and built: onboarding, SIM/eSIM activation, account settings and an online shop | [Demo](https://liatinbar.github.io/wecom-demo/) · [Case study](https://liatinbar.github.io/portfolio/work/wecom.html) |
+| **[Knowledge Base](https://github.com/liatinbar/insurance-kb)** | An internal AI-powered knowledge platform for customer service teams | [Demo](https://liatinbar.github.io/insurance-kb/) · [Case study](https://liatinbar.github.io/portfolio/work/knowledge-base.html) |
+| **[Layers](https://github.com/liatinbar/layers)** | A collaborative project management platform | [Demo](https://liatinbar.github.io/layers/) · [Case study](https://liatinbar.github.io/portfolio/work/layers.html) |
+| **[CoFFeeNet](https://github.com/liatinbar/coffeenet)** | A peer-to-peer coffee marketplace for Tel Aviv | [Demo](https://liatinbar.github.io/coffeenet/) · [Case study](https://liatinbar.github.io/portfolio/work/coffeenet.html) |
+| **[Match \| Me](https://github.com/liatinbar/matchme)** | A closet organizer, outfit planner and personal stylist | [Demo](https://liatinbar.github.io/matchme/) · [Case study](https://liatinbar.github.io/portfolio/work/matchme.html) |
+
+---
+
+#### How I work
+
+**Discover → Define → Design → Build with AI**
+
+Research (surveys, interviews, competitor reviews) · personas, flows and information architecture · usability testing · UI and design systems in Figma · front-end builds with AI coding tools
+
+**Tools:** Figma · Claude Code · HTML / CSS / JavaScript · React · TypeScript
+
+---
+
+📫 [Email](mailto:inbarliat4@gmail.com) · [LinkedIn](https://www.linkedin.com/in/liat-inbar-reis-18854147/)
