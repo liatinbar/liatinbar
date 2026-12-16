@@ -11,10 +11,10 @@
 | Project | What it is | |
 |---|---|---|
 | **[wecom online](https://github.com/liatinbar/wecom-demo)** | A mobile operator's customer journey, redesigned and built: onboarding, SIM/eSIM activation, account settings and an online shop | [Demo](https://liatinbar.github.io/wecom-demo/) · [Case study](https://liatinbar.github.io/portfolio/work/wecom.html) |
-| **[Knowledge Base](https://github.com/liatinbar/insurance-kb)** | An internal AI-powered knowledge platform for customer service teams | [Demo](https://liatinbar.github.io/insurance-kb/) · [Case study](https://liatinbar.github.io/portfolio/work/knowledge-base.html) |
+| **[Knowledge Base](https://github.com/liatinbar/insurance-kb)** | An AI-powered knowledge platform that streamlines internal service processes and improves customer experience. | [Demo](https://liatinbar.github.io/insurance-kb/) · [Case study](https://liatinbar.github.io/portfolio/work/knowledge-base.html) |
 | **[Layers](https://github.com/liatinbar/layers)** | A collaborative project management platform | [Demo](https://liatinbar.github.io/layers/) · [Case study](https://liatinbar.github.io/portfolio/work/layers.html) |
-| **[CoFFeeNet](https://github.com/liatinbar/coffeenet)** | A peer-to-peer coffee marketplace for Tel Aviv | [Demo](https://liatinbar.github.io/coffeenet/) · [Case study](https://liatinbar.github.io/portfolio/work/coffeenet.html) |
-| **[Match \| Me](https://github.com/liatinbar/matchme)** | A closet organizer, outfit planner and personal stylist | [Demo](https://liatinbar.github.io/matchme/) · [Case study](https://liatinbar.github.io/portfolio/work/matchme.html) |
+| **[CoFFeeNet](https://github.com/liatinbar/coffeenet)** | A mobile app: peer-to-peer coffee marketplace for coffee lovers | [Demo](https://liatinbar.github.io/coffeenet/) · [Case study](https://liatinbar.github.io/portfolio/work/coffeenet.html) |
+| **[Match \| Me](https://github.com/liatinbar/matchme)** | A mobile app: closet organizer, outfit planner and personal stylist | [Demo](https://liatinbar.github.io/matchme/) · [Case study](https://liatinbar.github.io/portfolio/work/matchme.html) |
 
 ---
 
