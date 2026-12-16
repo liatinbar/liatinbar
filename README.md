@@ -8,7 +8,7 @@
 
 #### Selected work
 
-| Project | What it is | |
+| Project | What it is | Links |
 |---|---|---|
 | **[wecom online](https://github.com/liatinbar/wecom-demo)** | A mobile operator's customer journey, redesigned and developed — from onboarding and SIM/eSIM activation to account management and online shopping. | [Demo](https://liatinbar.github.io/wecom-demo/) · [Case study](https://liatinbar.github.io/portfolio/work/wecom.html) |
 | **[Knowledge Base](https://github.com/liatinbar/insurance-kb)** | An AI-powered knowledge platform that streamlines internal service processes and improves customer experience. | [Demo](https://liatinbar.github.io/insurance-kb/) · [Case study](https://liatinbar.github.io/portfolio/work/knowledge-base.html) |
