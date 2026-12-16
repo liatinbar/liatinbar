@@ -1,6 +1,6 @@
 ### Hi, I'm Liat 👋
 
-**Product designer who builds.** I take products from UX research and strategy through UI design to fully functional, AI-built front ends — delivering working products ready for developer handoff and backend integration, not just static prototypes.
+**A product designer who builds.** Turning ideas into fully functional products through UX research, strategy, UI design and AI-powered development — from concept to integration.
 
 🌐 **Portfolio:** [liatinbar.github.io/portfolio](https://liatinbar.github.io/portfolio/)
 
